@@ -1,10 +1,12 @@
+<a id="english-docs"></a>
+
 # 🐾 PetClinic
 
 > **Book appointments. Shop for your pet. Track everything.** A full-stack veterinary clinic & pet store — all in one place.
 
 A bilingual (Persian / RTL) demo app: a beautiful React storefront backed by your own Express + MongoDB API. 
 
->  برای مستندات کامل فارسی به [پایین صفحه](#-پتکلینیک) بروید.
+> برای مستندات کامل فارسی به [پایین صفحه](#persian-docs) بروید.
 
 ## ✨ Features
 
@@ -149,14 +151,15 @@ _Care for your pets. Build something lovely. 🐾✨_
 <br>
 
 <div dir="rtl">
+<a id="persian-docs"></a>
 
 # 🐾 پت‌کلینیک
 
 > **نوبت بگیر. برای حیوان خانگی‌ات خرید کن. همه‌چیز را پیگیری کن.** یک کلینیک دامپزشکی و فروشگاه حیوانات خانگی تمام‌پشته — همه در یک‌جا.
 
-یک اپلیکیشن نمونهٔ دوزبانه (فارسی / راست‌به‌چپ): فروشگاهی زیبا با React که روی API اختصاصی شما بر بستر Express و MongoDB کار می‌کند. این پروژه ابتدا روی base44 ساخته شد و اکنون کاملاً مستقل، خودمیزبان و آمادهٔ استقرار توسط شماست.
+یک اپلیکیشن نمونهٔ دوزبانه (فارسی / راست‌به‌چپ): فروشگاهی زیبا با React که روی API اختصاصی شما بر بستر Express و MongoDB کار می‌کند.
 
-> 🇬🇧 **English?** برای مستندات کامل انگلیسی به [بالای صفحه](#-petclinic) بروید.
+> 🇺🇸 **English?** برای مستندات کامل انگلیسی به [بالای صفحه](#english-docs) بروید.
 
 ## ✨ امکانات
 
